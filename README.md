@@ -8,11 +8,9 @@ Implementar uma arquitetura de projeto em Go com base na Clean Arch
 
 # Endpoints:
 
-    ## POST: /users
+    POST: /users
 
         Cadastro dos usuários.
-
-        ### Payload:
         ```
             {
                 "name": "user1",
@@ -20,6 +18,6 @@ Implementar uma arquitetura de projeto em Go com base na Clean Arch
             }
         ```
 
-    ## GET: /users
+    GET: /users
     
         Lista todos os usários cadastrados
